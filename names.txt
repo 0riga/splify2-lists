@@ -89,3 +89,8 @@ forkop:youtube | Youtube
 ir4u:geosite-bluearchive | BlueArchive
 ir4u:geosite-bluearchive@cn | BlueArchive CN
 ir4u:geosite-nexon | Nexon
+ir4u:geosite-openai.srs	| OpenAI
+ir4u:geosite-openai@ads.srs	| OpenAI_ADs
+ir4u:geosite-openai@telemetry.srs	| OpenAI_telemetry
+ir4u:geosite-perplexity.srs	| Perplexity
+ir4u:geosite-xai.srs | XAI
