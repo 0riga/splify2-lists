@@ -1,6 +1,6 @@
 {
-  "version": "2026-11-29_15-10",
-  "generated_at": "2026-11-29T15:10:54Z",
+  "version": "2026-11-29_15-14",
+  "generated_at": "2026-11-29T15:14:22Z",
   "base_url": "https://raw.githubusercontent.com/0riga/splify2-lists/main/lists",
   "categories": [
     {
@@ -1735,7 +1735,7 @@
     {
       "id": "ir4u:geosite-openai",
       "kind": "domains",
-      "name_ru": "Geosite-Openai",
+      "name_ru": "OpenAI",
       "file": "ir4u/domains/geosite-openai.srs.lst",
       "format": "srs",
       "url": "https://github.com/0riga/iran-srs-mirror/releases/download/srs-e47de6f-dada8c5-7a0e5d1-a45a836-7a26ff0-1a48add-de4fda0-c10cf6f-7b4ccca/geosite-openai.srs",
@@ -1747,7 +1747,7 @@
     {
       "id": "ir4u:geosite-openai@ads",
       "kind": "domains",
-      "name_ru": "Geosite-Openai@Ads",
+      "name_ru": "OpenAI_ADs",
       "file": "ir4u/domains/geosite-openai@ads.srs.lst",
       "format": "srs",
       "url": "https://github.com/0riga/iran-srs-mirror/releases/download/srs-e47de6f-dada8c5-7a0e5d1-a45a836-7a26ff0-1a48add-de4fda0-c10cf6f-7b4ccca/geosite-openai%40ads.srs",
@@ -1759,7 +1759,7 @@
     {
       "id": "ir4u:geosite-openai@telemetry",
       "kind": "domains",
-      "name_ru": "Geosite-Openai@Telemetry",
+      "name_ru": "OpenAI_telemetry",
       "file": "ir4u/domains/geosite-openai@telemetry.srs.lst",
       "format": "srs",
       "url": "https://github.com/0riga/iran-srs-mirror/releases/download/srs-e47de6f-dada8c5-7a0e5d1-a45a836-7a26ff0-1a48add-de4fda0-c10cf6f-7b4ccca/geosite-openai%40telemetry.srs",
@@ -1771,7 +1771,7 @@
     {
       "id": "ir4u:geosite-perplexity",
       "kind": "domains",
-      "name_ru": "Geosite-Perplexity",
+      "name_ru": "Perplexity",
       "file": "ir4u/domains/geosite-perplexity.srs.lst",
       "format": "srs",
       "url": "https://github.com/0riga/iran-srs-mirror/releases/download/srs-e47de6f-dada8c5-7a0e5d1-a45a836-7a26ff0-1a48add-de4fda0-c10cf6f-7b4ccca/geosite-perplexity.srs",
@@ -1783,7 +1783,7 @@
     {
       "id": "ir4u:geosite-spotify",
       "kind": "domains",
-      "name_ru": "Geosite-Spotify",
+      "name_ru": "Spotify",
       "file": "ir4u/domains/geosite-spotify.srs.lst",
       "format": "srs",
       "url": "https://github.com/0riga/iran-srs-mirror/releases/download/srs-e47de6f-dada8c5-7a0e5d1-a45a836-7a26ff0-1a48add-de4fda0-c10cf6f-7b4ccca/geosite-spotify.srs",
@@ -1795,7 +1795,7 @@
     {
       "id": "ir4u:geosite-xai",
       "kind": "domains",
-      "name_ru": "Geosite-Xai",
+      "name_ru": "XAI",
       "file": "ir4u/domains/geosite-xai.srs.lst",
       "format": "srs",
       "url": "https://github.com/0riga/iran-srs-mirror/releases/download/srs-e47de6f-dada8c5-7a0e5d1-a45a836-7a26ff0-1a48add-de4fda0-c10cf6f-7b4ccca/geosite-xai.srs",
