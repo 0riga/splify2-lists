@@ -94,3 +94,4 @@ ir4u:geosite-openai@ads.srs	| OpenAI_ADs
 ir4u:geosite-openai@telemetry.srs	| OpenAI_telemetry
 ir4u:geosite-perplexity.srs	| Perplexity
 ir4u:geosite-xai.srs | XAI
+ir4u:geosite-spotify.srs | Spotify
