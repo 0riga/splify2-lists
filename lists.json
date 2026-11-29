@@ -1,6 +1,6 @@
 {
-  "version": "2026-11-29_15-01",
-  "generated_at": "2026-11-29T15:01:27Z",
+  "version": "2026-11-29_15-10",
+  "generated_at": "2026-11-29T15:10:54Z",
   "base_url": "https://raw.githubusercontent.com/0riga/splify2-lists/main/lists",
   "categories": [
     {
@@ -1702,8 +1702,8 @@
       "name_ru": "BlueArchive",
       "file": "ir4u/domains/geosite-bluearchive.srs.lst",
       "format": "srs",
-      "url": "https://github.com/0riga/iran-srs-mirror/releases/download/srs-e47de6f-dada8c5-7a0e5d1-a45a836-7a26ff0-1a48add-de4fda0-c10cf6f/geosite-bluearchive.srs",
-      "tag": "srs-e47de6f-dada8c5-7a0e5d1-a45a836-7a26ff0-1a48add-de4fda0-c10cf6f",
+      "url": "https://github.com/0riga/iran-srs-mirror/releases/download/srs-e47de6f-dada8c5-7a0e5d1-a45a836-7a26ff0-1a48add-de4fda0-c10cf6f-7b4ccca/geosite-bluearchive.srs",
+      "tag": "srs-e47de6f-dada8c5-7a0e5d1-a45a836-7a26ff0-1a48add-de4fda0-c10cf6f-7b4ccca",
       "source": "0riga/iran-srs-mirror",
       "source_name": "ir4u-srs",
       "default_on": false
@@ -1714,8 +1714,8 @@
       "name_ru": "BlueArchive CN",
       "file": "ir4u/domains/geosite-bluearchive@cn.srs.lst",
       "format": "srs",
-      "url": "https://github.com/0riga/iran-srs-mirror/releases/download/srs-e47de6f-dada8c5-7a0e5d1-a45a836-7a26ff0-1a48add-de4fda0-c10cf6f/geosite-bluearchive%40cn.srs",
-      "tag": "srs-e47de6f-dada8c5-7a0e5d1-a45a836-7a26ff0-1a48add-de4fda0-c10cf6f",
+      "url": "https://github.com/0riga/iran-srs-mirror/releases/download/srs-e47de6f-dada8c5-7a0e5d1-a45a836-7a26ff0-1a48add-de4fda0-c10cf6f-7b4ccca/geosite-bluearchive%40cn.srs",
+      "tag": "srs-e47de6f-dada8c5-7a0e5d1-a45a836-7a26ff0-1a48add-de4fda0-c10cf6f-7b4ccca",
       "source": "0riga/iran-srs-mirror",
       "source_name": "ir4u-srs",
       "default_on": false
@@ -1726,8 +1726,8 @@
       "name_ru": "Nexon",
       "file": "ir4u/domains/geosite-nexon.srs.lst",
       "format": "srs",
-      "url": "https://github.com/0riga/iran-srs-mirror/releases/download/srs-e47de6f-dada8c5-7a0e5d1-a45a836-7a26ff0-1a48add-de4fda0-c10cf6f/geosite-nexon.srs",
-      "tag": "srs-e47de6f-dada8c5-7a0e5d1-a45a836-7a26ff0-1a48add-de4fda0-c10cf6f",
+      "url": "https://github.com/0riga/iran-srs-mirror/releases/download/srs-e47de6f-dada8c5-7a0e5d1-a45a836-7a26ff0-1a48add-de4fda0-c10cf6f-7b4ccca/geosite-nexon.srs",
+      "tag": "srs-e47de6f-dada8c5-7a0e5d1-a45a836-7a26ff0-1a48add-de4fda0-c10cf6f-7b4ccca",
       "source": "0riga/iran-srs-mirror",
       "source_name": "ir4u-srs",
       "default_on": false
@@ -1735,11 +1735,11 @@
     {
       "id": "ir4u:geosite-openai",
       "kind": "domains",
-      "name_ru": "Openai",
+      "name_ru": "Geosite-Openai",
       "file": "ir4u/domains/geosite-openai.srs.lst",
       "format": "srs",
-      "url": "https://github.com/0riga/iran-srs-mirror/releases/download/srs-e47de6f-dada8c5-7a0e5d1-a45a836-7a26ff0-1a48add-de4fda0-c10cf6f/geosite-openai.srs",
-      "tag": "srs-e47de6f-dada8c5-7a0e5d1-a45a836-7a26ff0-1a48add-de4fda0-c10cf6f",
+      "url": "https://github.com/0riga/iran-srs-mirror/releases/download/srs-e47de6f-dada8c5-7a0e5d1-a45a836-7a26ff0-1a48add-de4fda0-c10cf6f-7b4ccca/geosite-openai.srs",
+      "tag": "srs-e47de6f-dada8c5-7a0e5d1-a45a836-7a26ff0-1a48add-de4fda0-c10cf6f-7b4ccca",
       "source": "0riga/iran-srs-mirror",
       "source_name": "ir4u-srs",
       "default_on": false
@@ -1747,11 +1747,11 @@
     {
       "id": "ir4u:geosite-openai@ads",
       "kind": "domains",
-      "name_ru": "Openai_ADS",
+      "name_ru": "Geosite-Openai@Ads",
       "file": "ir4u/domains/geosite-openai@ads.srs.lst",
       "format": "srs",
-      "url": "https://github.com/0riga/iran-srs-mirror/releases/download/srs-e47de6f-dada8c5-7a0e5d1-a45a836-7a26ff0-1a48add-de4fda0-c10cf6f/geosite-openai%40ads.srs",
-      "tag": "srs-e47de6f-dada8c5-7a0e5d1-a45a836-7a26ff0-1a48add-de4fda0-c10cf6f",
+      "url": "https://github.com/0riga/iran-srs-mirror/releases/download/srs-e47de6f-dada8c5-7a0e5d1-a45a836-7a26ff0-1a48add-de4fda0-c10cf6f-7b4ccca/geosite-openai%40ads.srs",
+      "tag": "srs-e47de6f-dada8c5-7a0e5d1-a45a836-7a26ff0-1a48add-de4fda0-c10cf6f-7b4ccca",
       "source": "0riga/iran-srs-mirror",
       "source_name": "ir4u-srs",
       "default_on": false
@@ -1759,11 +1759,11 @@
     {
       "id": "ir4u:geosite-openai@telemetry",
       "kind": "domains",
-      "name_ru": "Openai_telemetry",
+      "name_ru": "Geosite-Openai@Telemetry",
       "file": "ir4u/domains/geosite-openai@telemetry.srs.lst",
       "format": "srs",
-      "url": "https://github.com/0riga/iran-srs-mirror/releases/download/srs-e47de6f-dada8c5-7a0e5d1-a45a836-7a26ff0-1a48add-de4fda0-c10cf6f/geosite-openai%40telemetry.srs",
-      "tag": "srs-e47de6f-dada8c5-7a0e5d1-a45a836-7a26ff0-1a48add-de4fda0-c10cf6f",
+      "url": "https://github.com/0riga/iran-srs-mirror/releases/download/srs-e47de6f-dada8c5-7a0e5d1-a45a836-7a26ff0-1a48add-de4fda0-c10cf6f-7b4ccca/geosite-openai%40telemetry.srs",
+      "tag": "srs-e47de6f-dada8c5-7a0e5d1-a45a836-7a26ff0-1a48add-de4fda0-c10cf6f-7b4ccca",
       "source": "0riga/iran-srs-mirror",
       "source_name": "ir4u-srs",
       "default_on": false
@@ -1771,11 +1771,23 @@
     {
       "id": "ir4u:geosite-perplexity",
       "kind": "domains",
-      "name_ru": "Perplexity",
+      "name_ru": "Geosite-Perplexity",
       "file": "ir4u/domains/geosite-perplexity.srs.lst",
       "format": "srs",
-      "url": "https://github.com/0riga/iran-srs-mirror/releases/download/srs-e47de6f-dada8c5-7a0e5d1-a45a836-7a26ff0-1a48add-de4fda0-c10cf6f/geosite-perplexity.srs",
-      "tag": "srs-e47de6f-dada8c5-7a0e5d1-a45a836-7a26ff0-1a48add-de4fda0-c10cf6f",
+      "url": "https://github.com/0riga/iran-srs-mirror/releases/download/srs-e47de6f-dada8c5-7a0e5d1-a45a836-7a26ff0-1a48add-de4fda0-c10cf6f-7b4ccca/geosite-perplexity.srs",
+      "tag": "srs-e47de6f-dada8c5-7a0e5d1-a45a836-7a26ff0-1a48add-de4fda0-c10cf6f-7b4ccca",
+      "source": "0riga/iran-srs-mirror",
+      "source_name": "ir4u-srs",
+      "default_on": false
+    },
+    {
+      "id": "ir4u:geosite-spotify",
+      "kind": "domains",
+      "name_ru": "Geosite-Spotify",
+      "file": "ir4u/domains/geosite-spotify.srs.lst",
+      "format": "srs",
+      "url": "https://github.com/0riga/iran-srs-mirror/releases/download/srs-e47de6f-dada8c5-7a0e5d1-a45a836-7a26ff0-1a48add-de4fda0-c10cf6f-7b4ccca/geosite-spotify.srs",
+      "tag": "srs-e47de6f-dada8c5-7a0e5d1-a45a836-7a26ff0-1a48add-de4fda0-c10cf6f-7b4ccca",
       "source": "0riga/iran-srs-mirror",
       "source_name": "ir4u-srs",
       "default_on": false
@@ -1783,11 +1795,11 @@
     {
       "id": "ir4u:geosite-xai",
       "kind": "domains",
-      "name_ru": "XAI",
+      "name_ru": "Geosite-Xai",
       "file": "ir4u/domains/geosite-xai.srs.lst",
       "format": "srs",
-      "url": "https://github.com/0riga/iran-srs-mirror/releases/download/srs-e47de6f-dada8c5-7a0e5d1-a45a836-7a26ff0-1a48add-de4fda0-c10cf6f/geosite-xai.srs",
-      "tag": "srs-e47de6f-dada8c5-7a0e5d1-a45a836-7a26ff0-1a48add-de4fda0-c10cf6f",
+      "url": "https://github.com/0riga/iran-srs-mirror/releases/download/srs-e47de6f-dada8c5-7a0e5d1-a45a836-7a26ff0-1a48add-de4fda0-c10cf6f-7b4ccca/geosite-xai.srs",
+      "tag": "srs-e47de6f-dada8c5-7a0e5d1-a45a836-7a26ff0-1a48add-de4fda0-c10cf6f-7b4ccca",
       "source": "0riga/iran-srs-mirror",
       "source_name": "ir4u-srs",
       "default_on": false
