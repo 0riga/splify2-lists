@@ -95,3 +95,4 @@ ir4u:geosite-openai@telemetry	| OpenAI_telemetry
 ir4u:geosite-perplexity	| Perplexity
 ir4u:geosite-xai | XAI
 ir4u:geosite-spotify | Spotify
+ir4u:geosite-autodesk | Autodesk
